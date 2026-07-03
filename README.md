@@ -127,6 +127,12 @@ Microbiome-Analysis-QIIME2
 
 ---
 
+## reference
+- Barba, M., Martínez-Boví, R., Quereda, J. J., Mocé, M. L., Plaza-Dávila, M., Jiménez-Trigos, E., Gómez-Martín, Á., González-Torres, P., Carbonetto, B., & García-Roselló, E. (2020). Vaginal Microbiota Is Stable throughout the Estrous Cycle in Arabian Mares. Animals, 10(11), 2020. https://doi.org/10.3390/ani10112020
+- Quereda, J. J., Barba, M., Mocé, M. L., Gomis, J., Jiménez-Trigos, E., García-Muñoz, Á., Gómez-Martín, Á., González-Torres, P., Carbonetto, B., & García-Roselló, E. (2020). Vaginal Microbiota Changes During Estrous Cycle in Dairy Heifers. Frontiers in Veterinary Science, 7, 371. https://doi.org/10.3389/fvets.2020.00371
+
+--- 
+
 ## Author
 
 **Maanasa E**
