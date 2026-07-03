@@ -1,2 +1,148 @@
 # Microbiome-Analysis-QIIME2
 Comparative analysis of the vaginal microbiome of cattle and horses using QIIME2.
+
+---
+
+## Project Overview
+
+This project presents a comparative analysis of the vaginal microbiomes of cattle (*Bos taurus*) and horses (*Equus caballus*) using publicly available 16S rRNA gene sequencing data obtained from the NCBI Sequence Read Archive (SRA). The sequencing data were analyzed using QIIME2 to investigate microbial diversity, taxonomic composition, and community structure.
+
+---
+
+## Objectives
+
+- Compare the vaginal microbiome composition of cattle and horses.
+- Evaluate alpha and beta diversity.
+- Identify dominant bacterial taxa.
+- Visualize microbial community structure.
+- Perform statistical analysis of microbial diversity.
+
+---
+
+## Data Source
+
+The sequencing datasets used in this project were obtained from the NCBI Sequence Read Archive (SRA).
+
+- Database: NCBI SRA
+- Sequencing Type: 16S rRNA Gene Sequencing
+- Host Species:
+  - *Bos taurus*
+  - *Equus caballus*
+
+**Note:** No experimental sample collection or sequencing was performed in this study. This project focuses on downstream bioinformatics analysis of publicly available sequencing data.
+
+*(Replace this section with the BioProject (PRJNAxxxxxx) and SRA accession numbers (SRRxxxxxxx) used in your study.)*
+
+---
+
+## Bioinformatics Workflow
+
+1. Retrieval of raw sequencing data from NCBI SRA
+2. Conversion of SRA files to FASTQ format
+3. Import of sequencing data into QIIME2
+4. Quality assessment of sequencing reads
+5. Denoising using DADA2
+6. Generation of Amplicon Sequence Variants (ASVs)
+7. Taxonomic classification
+8. Alpha diversity analysis
+9. Beta diversity analysis
+10. Taxonomic composition analysis
+11. Statistical analysis
+12. Data visualization using R
+
+## Software Used
+
+- QIIME2
+- R
+- phyloseq
+- vegan
+- ggplot2
+- qiime2R
+
+---
+
+## Repository Structure
+
+```
+Microbiome-Analysis-QIIME2
+│
+├── README.md
+├── data/
+├── scripts/
+├── results/
+├── figures/
+└── docs/
+```
+
+---
+
+## Analysis Performed
+
+### Quality Control
+
+- Sequence quality visualization
+- Read filtering
+- Chimera removal
+- Denoising using DADA2
+
+### Taxonomic Analysis
+
+- Taxonomic assignment
+- Relative abundance analysis
+- Taxonomic bar plots
+
+### Alpha Diversity
+
+- Shannon Diversity
+- Simpson Diversity
+- Chao1 Richness
+- Observed Features
+
+### Beta Diversity
+
+- Bray-Curtis Distance
+- Jaccard Distance
+- PCoA
+- PERMANOVA
+
+### Data Visualization
+
+- Taxonomic Bar Plots
+- Alpha Diversity plots
+- PCoA Plots
+- Heatmaps
+
+---
+
+## Skills Demonstrated
+
+- Microbiome Bioinformatics
+- QIIME2 Workflow
+- 16S rRNA Analysis
+- R Programming
+- Statistical Analysis
+- Data Visualization
+- Reproducible Research
+- Biological Data Interpretation
+
+---
+
+## Author
+
+**Maanasa E**
+
+Integrated M.Sc. Biotechnology Student
+
+Research Interests:
+- Bioinformatics
+- Microbiome Research
+- Next Generation Sequencing (NGS)
+- Computational Biology
+- Microbial Genomics
+
+LinkedIn:
+https://www.linkedin.com/in/maanasa-e-3b141037a/
+
+GitHub:
+https://github.com/maanasa-biotech
+
