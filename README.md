@@ -21,18 +21,18 @@ This project presents a comparative analysis of the vaginal microbiomes of cattl
 
 ## Data Source
 
-The sequencing datasets used in this project were obtained from the NCBI Sequence Read Archive (SRA).
+The datasets analyzed in this repository were obtained from the **NCBI Sequence Read Archive (SRA)**.
 
-- Database: NCBI SRA
-- Sequencing Type: 16S rRNA Gene Sequencing
-- Host Species:
-  - *Bos taurus*
-  - *Equus caballus*
+| Species | BioProject | Original Study |
+|----------|------------|----------------|
+| *Bos taurus* | PRJNA629084 | Quereda et al., 2020 |
+| *Equus caballus* | PRJNA629105 | Barba et al., 2020 |
+
+This project is a secondary bioinformatics analysis of publicly available 16S rRNA gene sequencing datasets. No experimental sample collection, DNA extraction, library preparation, or sequencing was performed as part of this work. The repository focuses on the downstream analysis of the sequencing data using QIIME2 and R.
 
 **Note:** No experimental sample collection or sequencing was performed in this study. This project focuses on downstream bioinformatics analysis of publicly available sequencing data.
 
-*(Replace this section with the BioProject (PRJNAxxxxxx) and SRA accession numbers (SRRxxxxxxx) used in your study.)*
-
+ 
 ---
 
 ## Bioinformatics Workflow
